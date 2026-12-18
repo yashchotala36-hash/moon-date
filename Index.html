@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ananya 🌸</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: white;
+  text-align: center;
+  font-family: Georgia, serif;
+  background:
+    radial-gradient(ellipse at 50% 45%, #a64e91 0%, transparent 50%),
+    linear-gradient(145deg, #190c30, #49204e, #a34d83);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, #ffb9e655, transparent 25%),
+    radial-gradient(circle at 80% 70%, #ff91d044, transparent 30%);
+  pointer-events: none;
+}
+
+.side {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  overflow: hidden;
+  z-index: 10;
+  color: #ffd4ef;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-shadow: 0 0 10px #ff7acb;
+}
+
+.left { left: 3px; }
+.right { right: 3px; }
+
+.side span {
+  writing-mode: vertical-rl;
+  animation: glow 2s infinite alternate;
+}
+
+.right span {
+  transform: rotate(180deg);
+}
+
+main {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+  margin: auto;
+  padding: 90px 45px 60px;
+}
+
+.top {
+  font-family: Arial, sans-serif;
+  letter-spacing: 5px;
+  font-size: 10px;
+  color: #ffd0ee;
+}
+
+.flower {
+  font-size: 65px;
+  margin: 22px 0;
+  filter: drop-shadow(0 0 20px #ff91d9);
+  animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+  font-size: clamp(55px, 13vw, 85px);
+  font-weight: normal;
+  font-style: italic;
+  color: #ffe3f5;
+  text-shadow: 0 0 10px #ff8fd7,
+               0 0 30px #ff5fc3,
+               0 0 60px #ed8bcf;
+}
+
+.subtitle {
+  margin-top: 20px;
+  line-height: 2;
+  font-size: 15px;
+  color: #ffe0f4;
+}
+
+.garden {
+  margin: 35px auto;
+  font-size: 34px;
+  line-height: 2;
+  max-width: 360px;
+  filter: drop-shadow(0 0 12px #ff9bdc);
+}
+
+.card {
+  margin: 35px auto;
+  padding: 30px 20px;
+  max-width: 400px;
+  border: 1px solid #ffb4e2;
+  border-radius: 25px;
+  background: #ffffff15;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 35px #f78bc555;
+  line-height: 2;
+}
+
+h2 {
+  font-size: 32px;
+  font-style: italic;
+  font-weight: normal;
+  color: #ffd4f1;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 15px 30px;
+  border-radius: 50px;
+  border: 1px solid #ffcaeb;
+  background: linear-gradient(90deg, #e86bb0, #a64c9c);
+  color: white;
+  font-size: 15px;
+  margin-top: 25px;
+  box-shadow: 0 0 25px #ff80ca;
+  cursor: pointer;
+}
+
+#letter {
+  display: none;
+}
+
+.petals {
+  position: fixed;
+  top: -40px;
+  z-index: 1;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+.star {
+  position: fixed;
+  color: #fff4d9;
+  animation: twinkle 2s infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes float {
+  50% { transform: translateY(-17px) rotate(5deg); }
+}
+
+@keyframes glow {
+  to { opacity: .45; text-shadow: 0 0 20px white; }
+}
+
+@keyframes twinkle {
+  from { opacity: .2; transform: scale(.7); }
+  to { opacity: 1; transform: scale(1.4); }
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(500deg);
+    opacity: 0;
+  }
+}
+
+footer {
+  padding: 35px 10px;
+  color: #ffd4ef;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="side left">
+  <span>I LOVE YOU ANANYA ♥</span>
+  <span>I LOVE YOU ANANYA ♥</span>
+  <span>I LOVE YOU ANANYA ♥</span>
+</div>
+
+<div class="side right">
+  <span>I LOVE YOU ANANYA ♥</span>
+  <span>I LOVE YOU ANANYA ♥</span>
+  <span>I LOVE YOU ANANYA ♥</span>
+</div>
+
+<main>
+  <div class="top">
+    ✧ A MAGICAL LITTLE WORLD ✧
+  </div>
+
+  <div class="flower">🌸</div>
+
+  <h1>Ananya</h1>
+
+  <p class="subtitle">
+    Welcome to your little fairy garden... ♡<br>
+    A world filled with flowers, magic and love.
+  </p>
+
+  <div class="garden">
+    🌷 🌸 🌹 🌷<br>
+    🦋 ✨ 🦋 ✨<br>
+    🌹 🌺 🌸 🌹<br>
+    ✨ 💗 ✨ 💗<br>
+    🌷 🌸 🌹 🌷
+  </div>
+
+  <div class="card">
+    <h2>My Favourite Person</h2>
+    Every flower in this garden is a little
+    reminder of how special you are.
+
+    <br>
+    <button onclick="openLetter()">
+      Open Your Love Letter 💌
+    </button>
+  </div>
+
+  <div class="card" id="letter">
+    <h2>Dear Ananya ♡</h2>
+
+    I wish I could give you a garden
+    full of flowers and a sky full of stars.
+
+    <br><br>
+
+    But for now, I made this little
+    magical world just for you.
+
+    <br><br>
+
+    You deserve happiness, beautiful
+    memories and endless reasons to smile.
+
+    <br><br>
+
+    I LOVE YOU, ANANYA! 💗
+
+    <br>
+    <span style="font-size:35px">🌹🦋🌷</span>
+  </div>
+</main>
+
+<footer>
+  MADE WITH LOVE · ONLY FOR ANANYA ♡
+</footer>
+
+<script>
+function openLetter() {
+  const letter = document.getElementById("letter");
+  letter.style.display = "block";
+  letter.scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+}
+
+const flowers = ["🌸", "🌷", "🌹", "💗", "✨"];
+
+function createPetal() {
+  const p = document.createElement("div");
+  p.className = "petals";
+  p.innerText = flowers[
+    Math.floor(Math.random() * flowers.length)
+  ];
+
+  p.style.left = Math.random() * 100 + "vw";
+  p.style.fontSize = (15 + Math.random() * 18) + "px";
+  p.style.animationDuration = (6 + Math.random() * 6) + "s";
+
+  document.body.appendChild(p);
+  setTimeout(() => p.remove(), 12000);
+}
+
+setInterval(createPetal, 350);
+
+for (let i = 0; i < 35; i++) {
+  const s = document.createElement("div");
+  s.className = "star";
+  s.innerText = "✦";
+  s.style.left = Math.random() * 100 + "vw";
+  s.style.top = Math.random() * 100 + "vh";
+  s.style.animationDelay = Math.random() * 3 + "s";
+  document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
